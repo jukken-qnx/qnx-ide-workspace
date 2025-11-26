@@ -1,0 +1,10 @@
+16:24:38 **** Clean-only build of configuration aarch64le-debug for project rm_further ****
+make -j12 clean 
+rm -f *.o pulse_rcv pulse_snd ionotify ionotify_client_pulse ionotify_client_poll thread_pool get_pulse intwait time2 timectrl io_msg io_msg_client ionotify_client_close thread_pool_unblock
+cd solutions && make clean_soln
+make[1]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/rm_further/solutions'
+rm -f *.o pulse_rcv pulse_snd ionotify ionotify_client_pulse ionotify_client_poll thread_pool get_pulse intwait time2 timectrl io_msg io_msg_client ionotify_client_close thread_pool_unblock
+make[1]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/rm_further/solutions'
+
+16:24:38 Build Finished. 0 errors, 0 warnings. (took 204ms)
+

@@ -1,0 +1,4 @@
+bus_speed.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/i2c/bcm2711/bus_speed.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/i2c/bcm2711/proto.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\aarch64\bcm2711.h

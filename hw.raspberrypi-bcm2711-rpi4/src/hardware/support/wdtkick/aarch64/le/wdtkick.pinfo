@@ -1,0 +1,8 @@
+STATE=Desktop
+INSTALLDIR=aarch64le/bin/
+INSTALLNAME=wdtkick
+NAME=wdtkick
+USER=jukken
+HOST=CI0600000002228
+DATE=2025/11/26-11:35:57-WEST
+DESCRIPTION=Generic watchdog kick utility

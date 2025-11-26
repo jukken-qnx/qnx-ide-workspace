@@ -1,0 +1,119 @@
+16:50:02 **** Clean-only build of configuration QNX QCC for project hw.nxp-imx8qm-mek ****
+make clean 
+make -Cimages clean 
+make[1]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/images'
+make  -Cmek -fMakefile clean
+make[2]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/images/mek'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  qnx-ifs* *.bin *.imx
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  *.sym
+make[2]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/images/mek'
+make[1]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/images'
+make -Csrc clean 
+make[1]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src'
+make  -Clib -fMakefile clean 
+make[2]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib'
+make  -Chw_vendor -fMakefile clean 
+make[3]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor'
+make  -Cnxp -fMakefile clean
+make[4]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp'
+make  -Cimx8 -fMakefile clean
+make[5]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8'
+make -j 1 -Cmu -fMakefile clean 
+make[6]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/mu'
+make  -Caarch64 -fMakefile clean
+make[7]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/mu/aarch64'
+make -j 1 -Ca-le -fMakefile clean 
+make[8]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/mu/aarch64/a-le'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r libmu-mx8.a  *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[8]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/mu/aarch64/a-le'
+make -j 1 -Cso-le -fMakefile clean
+make[8]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/mu/aarch64/so-le'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r libmu-mx8.so libmu-mx8S.a *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[8]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/mu/aarch64/so-le'
+make[7]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/mu/aarch64'
+make[6]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/mu'
+make -j 1 -Csci -fMakefile clean
+make[6]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/sci'
+make  -Caarch64 -fMakefile clean
+make[7]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/sci/aarch64'
+make -j 1 -Ca.le -fMakefile clean 
+make[8]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/sci/aarch64/a.le'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r libnxp_imx8_sci.a  *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[8]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/sci/aarch64/a.le'
+make -j 1 -Cso.le -fMakefile clean
+make[8]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/sci/aarch64/so.le'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r libnxp_imx8_sci.so libnxp_imx8_sciS.a *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[8]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/sci/aarch64/so.le'
+make[7]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/sci/aarch64'
+make[6]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8/sci'
+make[5]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp/imx8'
+make[4]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor/nxp'
+make[3]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/hw_vendor'
+make  -Cdma -fMakefile clean
+make[3]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma'
+make  -Cedma -fMakefile clean
+make[4]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma/edma'
+make  -Caarch64 -fMakefile clean
+make[5]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma/edma/aarch64'
+make -j 1 -Ca-le -fMakefile clean 
+make[6]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma/edma/aarch64/a-le'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r libdma-edma.a  *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[6]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma/edma/aarch64/a-le'
+make -j 1 -Cso-le -fMakefile clean
+make[6]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma/edma/aarch64/so-le'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r libdma-edma.so libdma-edmaS.a *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[6]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma/edma/aarch64/so-le'
+make[5]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma/edma/aarch64'
+make[4]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma/edma'
+make[3]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib/dma'
+make[2]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/lib'
+make  -Capps -fMakefile clean  
+make[2]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps'
+make  -Chypervisor -fMakefile clean
+make[3]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor'
+make  -Cdemos -fMakefile clean
+make[4]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor/demos'
+make  -Cshmem-host -fMakefile clean
+make[5]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor/demos/shmem-host'
+make -j 1 -Cnto-aarch64-le -fMakefile clean 
+make[6]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor/demos/shmem-host/nto-aarch64-le'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r shmem-host  *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[6]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor/demos/shmem-host/nto-aarch64-le'
+make -j 1 -Cnto-x86_64-o -fMakefile clean
+make[6]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor/demos/shmem-host/nto-x86_64-o'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r shmem-host  *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[6]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor/demos/shmem-host/nto-x86_64-o'
+make[5]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor/demos/shmem-host'
+make[4]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor/demos'
+make[3]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps/hypervisor'
+make[2]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/apps'
+make  -Chardware -fMakefile clean  
+make[2]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware'
+make  -Cdevb -fMakefile clean 
+make[3]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb'
+make  -Cahci -fMakefile clean 
+make[4]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/ahci'
+make  -Caarch64 -fMakefile clean
+make[5]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/ahci/aarch64'
+make -j 1 -Cmx8x.le -fMakefile clean
+make[6]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/ahci/aarch64/mx8x.le'
+C:/Users/jukken/qnx800/host/win64/x86_64/usr/bin/rm -f  -r devb-ahci-mx8x  *.pinfo *.o *.err *.map mapfile *.sym *.i *.dep  *.gcno *.gcda  
+make[6]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/ahci/aarch64/mx8x.le'
+make[5]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/ahci/aarch64'
+make[4]: Leaving directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/ahci'
+make  -Csdmmc -fMakefile clean
+make[4]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/sdmmc'
+make  -Caarch64 -fMakefile clean
+make[5]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/sdmmc/aarch64'
+make -j 1 -Cmx8x.le -fMakefile clean
+make[6]: Entering directory 'C:/Users/jukken/ide-8.0-workspace/hw.nxp-imx8qm-mek/src/hardware/devb/sdmmc/aarch64/mx8x.le'
+make[5]: *** [recurse.mk:134: clean] Error 130
+make[4]: *** [recurse.mk:134: clean] Error 130
+make[3]: *** [recurse.mk:134: clean] Error 130
+make[2]: *** [recurse.mk:134: clean] Error 130
+make[1]: *** [recurse.mk:134: clean] Error 130
+make: *** [Makefile:30: clean] Error 130
+Command canceled
+
+16:50:06 Build Cancelled. (took 3s.846ms)
+

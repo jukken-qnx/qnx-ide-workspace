@@ -1,0 +1,9 @@
+hwibus_add_usb.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/hwibus_add_usb.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/sys/startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/aarch64/cpu_startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/arm/armboth_startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/sys/restore_ifs.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/hw/hwinfo_private.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/sys/hwinfo.h

@@ -1,0 +1,11 @@
+
+Driver-specific options:
+(To be set in the config file by parameter 'bs' under section 'bus'.)
+
+    d_nss        /* Delay in spi_ref_clk for the length that the master mode chip select outputs are de-asserted between words when Config_reg0 [CLK_PHA], cpha = 0, 0:no delay , 1-255:# clock cycles */
+    d_btwn       /* Delay in spi_ref_clk between one chip select de-assertion and the assertion of the next chip select, 0:no delay , 1-255:# clock cycles */
+    d_after      /* Delay in spi_ref_clk between last bit of current word and the first bit of the next word, 0:no delay , 1-255:# clock cycles */
+    d_int        /* Added delay in spi_ref_clk cycles between n_ss_out going low and first bit transfer, 0:no delay , 1-255:# clock cycles */
+    fcs          /* Force chip select, specific for TPM SLB 9670, 1: enable 0: default */
+    rst_paddr    /* Reset register physical address */
+    rst_mask     /* Reset register mask */

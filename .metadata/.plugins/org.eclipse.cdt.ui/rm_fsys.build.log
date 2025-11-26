@@ -1,0 +1,6 @@
+18:44:58 **** Incremental Build of configuration x86_64-debug for project rm_fsys ****
+make -j12 all 
+make: Nothing to be done for 'all'.
+
+18:44:58 Build Finished. 0 errors, 0 warnings. (took 107ms)
+

@@ -1,0 +1,7 @@
+hw_rtc_ds1743.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/hw_rtc_ds1743.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/sys/startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/aarch64/cpu_startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/arm/armboth_startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/lib/public/sys/restore_ifs.h

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "template": {
+    "projectId": "ide-8.0-workspace",
+    "artifactName": "ide-8.0-workspace",
+    "buildType": "QnxRecMake",
+    "language": "cpp",
+    "archlist": "x86_64,aarch64le",
+    "artifactType": "Executable"
+  }
+}

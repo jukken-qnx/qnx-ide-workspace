@@ -1,0 +1,5 @@
+description.buildorder=hw.raspberrypi-bcm2711-rpi4/hypervisor-guest-arm/hw.xilinx-zynq-kr260/hypervisor-guest-arm-john/hw.nxp-imx8qm-mek
+description.defaultbuildorder=false
+eclipse.preferences.version=1
+encoding=UTF-8
+version=1

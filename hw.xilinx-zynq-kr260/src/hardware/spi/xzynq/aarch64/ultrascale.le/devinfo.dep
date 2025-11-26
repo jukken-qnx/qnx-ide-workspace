@@ -1,0 +1,3 @@
+devinfo.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/spi/xzynq/devinfo.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/spi/xzynq/xzynq_spi.h

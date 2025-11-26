@@ -1,0 +1,7 @@
+as_find.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/lib/as_find.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/lib/public/startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/lib/public/sys/startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/lib/public/aarch64/cpu_startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/lib/public/arm/armboth_startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/lib/public/sys/restore_ifs.h

@@ -1,0 +1,10 @@
+init_hwinfo.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/boards/xzynq/init_hwinfo.c \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\sys\startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\aarch64\cpu_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\arm\armboth_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\sys\restore_ifs.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/boards/xzynq/mpsoc_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\hw\hwinfo_private.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\sys\hwinfo.h

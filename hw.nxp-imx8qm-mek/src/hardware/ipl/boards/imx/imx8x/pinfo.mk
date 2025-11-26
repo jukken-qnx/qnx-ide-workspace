@@ -1,0 +1,10 @@
+define PINFO
+PINFO DESCRIPTION=i.MX8X IPL
+endef
+LDF_ += -static
+LDF_qcc += -static
+LIBS += nxp_imx8_sci
+ASFLAGS += -DIMX_ASM_MACROS_EN
+CCFLAGS += -DIMX_FDT_LOAD_ADDR=0x81000000
+CCFLAGS += -DIMX_FDT_FILE_NAME=\"IMX-DTB\"
+include extra.mk

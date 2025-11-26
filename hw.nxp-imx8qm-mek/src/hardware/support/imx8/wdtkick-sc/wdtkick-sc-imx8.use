@@ -1,0 +1,10 @@
+%C Watchdog refresh utility for i.MX8 family that use sc-imx8 driver
+
+Syntax:
+	wdtkick-sc-imx8 [options]
+Options:
+ -p priority   Define priority of the Watchdog Timer Module event (default: 10)
+ -t time       Set wdog refresh time in milliseconds (default: 5000)
+
+Example to run wdtkick utility on i.MX8:
+    wdtkick-sc-imx8 -t 5000 -p 2

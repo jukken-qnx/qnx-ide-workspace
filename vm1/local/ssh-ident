@@ -1,0 +1,4 @@
+# File that can be used with ssh/scp/sftp commands to connect to a VM
+# securely using an option such as '-o UserKnownHostsFile=local/ssh-ident'.
+* ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDDPkR6/Mpm5mXRRUvpzwiqW8NcEBYiHRmFRGrYRZtjFK8WcepdOsHBeJuh6ZKD2w4YRgK/+QIRH0KcnEruFVGEO8+scEuXklgZPI3wLeEC/FW8S2j/BDyXJV4FCLqZOzKnu8Apy6nlYXhsHrFShxwFiZ9G+WdypKifIEQ8jyEeg4MJQZFG5glNoOjSB6vq/+jircJERDEZslYOV0iNqDesIutKBfZWOBzjmCPLbAd8rfPQCJOKlOKXWorb+eQWXzhEMUVnJIWsFPfBZmgDHqP8TXkv9AUHXTm0aK+02zV+vk63i0JKWjZeNvDbud4ZQmRqx1OcyBgZkMq/0FvojaQACzqhVOhUSxHmZlh5QJqe+DM9jtZzkeflWGymtzwEWB4Fq99U/k0IhX0rhwcLIlEVCGkmEyGyRJ+4KuX8XJR8tUoz+9G19ZslG0c/WmdLKXQqfet70bk/8H0mnmdWC/ii2DyR/qDMBJI+fW7T5I6a4eWPBHVJYi1NBPRFEL1tLwU=
+* ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDopApnNYku79fMAwscViFt3TBSt9GE/QZwnNuguS0Kj

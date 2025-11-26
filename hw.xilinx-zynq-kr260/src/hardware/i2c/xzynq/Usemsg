@@ -1,0 +1,23 @@
+XZYNQ/Versal I2C driver
+
+%C [options]
+
+Options:
+-p          Base address of the controller
+            (Default Versal: 0xFF020000, XZynq : 0xFF030000)
+-i          IRQ number
+            (Default Versal: 46, XZynq : 50)
+-c freq     Set the I2Cx_REF_CLK frequency in hardware.
+            The driver will attempt to set the I2Cx_REF_CLK to this frequency (in Hz).
+            (Default: Read the current I2Cx_REF_CLK frequency from hardware).
+-C freq     Don't attempt to get or set the I2Cx_REF_CLK frequency from hardware.
+            Instead, leave the clock registers as-is and use this reference clock
+            'freq' value when calculating the I2C bus speed divisors.
+            Note: Use this option only if the driver fails to get or set the
+            correct frequency of I2Cx_REF_CLK when using the '-c' option.
+-v          verbose (Default: 2)
+
+Generic options:
+--b bus_speed       Default bus speed. (Default: 100000)
+--u unit            Unit number. Number to append to device name
+                    prefix (/dev/i2c). (Default: 0)

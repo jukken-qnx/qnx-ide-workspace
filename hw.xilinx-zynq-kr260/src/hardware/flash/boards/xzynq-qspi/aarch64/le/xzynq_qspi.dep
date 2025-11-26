@@ -1,0 +1,7 @@
+xzynq_qspi.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/flash/boards/xzynq-qspi/xzynq_qspi.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/flash/mtd-snor/soc/xzynq_gqspi/xzynq_gqspi.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\soc\xilinx\mpsoc.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\soc\xilinx\xzynq.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\soc\xilinx\xzynq_irq.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/flash/mtd-snor/f3s_snor.h

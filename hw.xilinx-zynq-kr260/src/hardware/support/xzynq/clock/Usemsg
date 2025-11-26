@@ -1,0 +1,6 @@
+Clock Driver for XZYNQ
+Syntax:
+%C [-v]
+Options:
+
+    -v - increase verbosity

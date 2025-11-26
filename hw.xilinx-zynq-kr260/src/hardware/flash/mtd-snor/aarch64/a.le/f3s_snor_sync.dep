@@ -1,0 +1,3 @@
+f3s_snor_sync.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/flash/mtd-snor/f3s_snor_sync.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/flash/mtd-snor/f3s_snor.h

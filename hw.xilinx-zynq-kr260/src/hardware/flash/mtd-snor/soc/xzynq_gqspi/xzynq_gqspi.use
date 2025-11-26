@@ -1,0 +1,23 @@
+
+
+Notes for XZYNQ QSPI soc-specific(soc) options:
+soc options: all options are separated by colons
+
+'bus_speed'         QSPI bus speed (in Hz), default=150000000, max=150000000
+'input_clk'         QSPI reference clock for QSPI controller (in Hz)
+'irq'               QSPI system interrupt number (Versal: 157, Ultrascale: 47)
+'base_addr'         Base address of QSPI register (Versal: 0xF1030100, Ultrascale: 0xFF0F0100)
+'delay_addr'        TAP delay register address (Versal: 0xF103003C, Ultrascale: 0xFF180390)
+'rst_addr'          QSPI reset register address (Versal: 0xF1260300, Ultrascale: 0xFF5E0238)
+'clk_id'            Clock ID of QSPI clock (Versal: 2, Ultrascale: 21)
+'ignore_clk_drvr'   If enabled, the driver won't interface with the clock driver to get or
+                        set the QSPI input clock value in hardware. (def.=0)
+                    Note: Use this option only if the driver fails to get or set the correct
+                        frequency of QSPI_REF_CLK automatically.
+'disable_dma'       If enabled, the driver will use I/O mode instead of DMA mode. (def.=0)
+
+Examples of soc options:
+For VCK190 board:
+%C -v -s verbose=5,numcs=2,stripe,soc=input_clk=300000000:bus_speed=150000000:irq=157:base_addr=0xF1030100:delay_addr=0xF103003C:rst_addr=0xF1260300:clk_id=2 &
+For ZCU10X board:
+%C -v -s verbose=5,numcs=2,stripe,soc=input_clk=300000000:bus_speed=150000000:irq=47:base_addr=0xFF0F0100:delay_addr=0xFF180390:rst_addr=0xFF5E0238:clk_id=21 &

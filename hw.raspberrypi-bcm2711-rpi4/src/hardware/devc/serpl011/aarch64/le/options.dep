@@ -1,0 +1,6 @@
+options.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devc/serpl011/options.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devc/serpl011/externs.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devc/serpl011/variant.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\hw\dma.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devc/serpl011/proto.h

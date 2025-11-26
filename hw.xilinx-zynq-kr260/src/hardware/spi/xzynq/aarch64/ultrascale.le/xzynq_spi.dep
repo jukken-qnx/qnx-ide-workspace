@@ -1,0 +1,5 @@
+xzynq_spi.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/spi/xzynq/xzynq_spi.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/spi/xzynq/xzynq_spi.h \
+ variant.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\hw\xzynq_clk.h

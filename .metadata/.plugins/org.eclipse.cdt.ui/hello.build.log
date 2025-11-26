@@ -1,0 +1,10 @@
+16:04:40 **** Incremental Build of configuration aarch64le-debug for project hello ****
+make -j12 all 
+qcc -g -Vgcc_ntox86_64 -Wall  -g -Vgcc_ntox86_64  hello.c   -o hello
+hello.c: In function 'main':
+hello.c:35:17: warning: implicit declaration of function 'sleep' [-Wimplicit-function-declaration]
+   35 |                 sleep(1);
+      |                 ^~~~~
+
+16:04:41 Build Finished. 0 errors, 1 warnings. (took 850ms)
+

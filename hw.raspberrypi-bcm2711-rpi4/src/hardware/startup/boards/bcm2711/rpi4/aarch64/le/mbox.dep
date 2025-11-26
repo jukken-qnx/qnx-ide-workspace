@@ -1,0 +1,8 @@
+mbox.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/boards/bcm2711/mbox.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/boards/bcm2711/mbox.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\sys\startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\aarch64\cpu_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\arm\armboth_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\sys\restore_ifs.h

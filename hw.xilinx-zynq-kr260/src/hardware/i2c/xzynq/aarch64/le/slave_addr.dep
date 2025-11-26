@@ -1,0 +1,7 @@
+slave_addr.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/i2c/xzynq/slave_addr.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/i2c/xzynq/proto.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\sys\hwinfo.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\soc\xilinx\mpsoc.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\soc\xilinx\xzynq.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\soc\xilinx\xzynq_irq.h

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="com.qnx.tools.ide.qde.ui.QDELaunch">
+    <booleanAttribute key="auto_pick_program" value="true"/>
+    <stringAttribute key="com.qnx.tools.ide.qde.core.TARGET_ATTR" value="vm1"/>
+    <booleanAttribute key="defaults_pending" value="true"/>
+    <stringAttribute key="org.eclipse.cdt.launch.PROJECT_ATTR" value="rm_writing"/>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/rm_writing"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="4"/>
+    </listAttribute>
+</launchConfiguration>

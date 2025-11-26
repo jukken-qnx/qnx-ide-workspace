@@ -1,0 +1,6 @@
+17:50:15 **** Incremental Build of configuration Default for project keyboard ****
+make -k all 
+make: Nothing to be done for 'all'.
+
+17:50:15 Build Finished. 0 errors, 0 warnings. (took 110ms)
+

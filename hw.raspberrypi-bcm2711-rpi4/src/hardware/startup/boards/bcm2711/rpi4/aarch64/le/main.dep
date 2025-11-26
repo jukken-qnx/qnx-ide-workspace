@@ -1,0 +1,13 @@
+main.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/boards/bcm2711/main.c \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\sys\startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\aarch64\cpu_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\arm\armboth_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\sys\restore_ifs.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/boards/public/aarch64/bcm2711.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\hw\hwinfo_private.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\sys\hwinfo.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/boards/bcm2711/mbox.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/boards/bcm2711/bcm2711_startup.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/boards/bcm2711/rpi4/board.h

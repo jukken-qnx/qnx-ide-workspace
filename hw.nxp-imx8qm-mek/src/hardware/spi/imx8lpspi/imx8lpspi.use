@@ -1,0 +1,18 @@
+
+Driver-specific options:
+(To be set in the config file by parameter 'bs' under section 'bus'.)
+
+  dma                 Enable DMA transfer (default: non-DMA)
+  dbt=num             Delay between transfers. In terms of half SPI shift clock. (default: 0)
+  pcssck=num          Delay from the PCS assertion to the first SCK edge. In terms of half SPI shift clock. (default: 0)
+  sckpcs=num          Delay from the last SCK edge to the PCS negation. In terms of half SPI shift clock. (default: 0)
+  pincfg=num          Pin configuration. (default: 0)
+                      0 - SDI is used for input data and SDO for output data.
+                      1 - SDI is used for both input and output data.
+                      2 - SDO is used for both input and output data.
+                      3 - SDO is used for input data and SDI for output data.
+  rx_dma=num:num:num  Configures the eDMA instance, channel number and irq number for the Rx channel. (default: 0:0:0)
+  smmu=on|off|1|0     Turn on/off (1/0) the use of local IO MMU protection services. (default: off)
+                      Note: This option should only be used with DMA option.
+  sample=1|0          Specifies the SCK clock edge on which LSPI, when in Master mode, samples input data - 0=SCK edge, 1=Delayed SCK edge. (default: 0)
+  tx_dma=num:num:num  Configures the eDMA instance, channel number and irq number for the Tx channel. (default: 0:0:0)

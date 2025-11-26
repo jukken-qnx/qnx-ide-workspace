@@ -1,0 +1,20 @@
+I2C manager for Lower Power I2C interface
+
+%C [options]
+
+Options:
+-I interface    I2C unit number in HWI table(0 | 1 | 2 | 3 | ..  Default: 0)
+-c clock        Input clock. (Default: 24000000)
+-p physbase     Device physical base address. (Default: 0)
+-i intr         IRQ number. (Default: -1)
+-v verbose      Verbose mode. (Default: 2)
+-b blocking     Driver in blocking mode. Transmits are not interrupt driven. DEPRECATED option.
+-t timeout      Command timeout in ms. (Default: 1000ms)
+-r retry        Number of retries when NACK is detected. If retry is non zero value and NACK is detected a transaction is repeated max.
+                n-times where n can be between 0-255. (Default: 0)
+
+Generic options:
+--b bus_speed   Default bus speed
+                (Default: 100000)
+--u unit        Unit number. Number to append to device name prefix (/dev/i2c)
+                (Default: 0)

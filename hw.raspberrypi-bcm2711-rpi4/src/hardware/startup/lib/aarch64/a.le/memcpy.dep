@@ -1,0 +1,2 @@
+memcpy.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/startup/lib/memcpy.c

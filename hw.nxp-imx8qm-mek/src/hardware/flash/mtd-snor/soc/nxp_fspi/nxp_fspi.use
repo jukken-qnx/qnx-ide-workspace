@@ -1,0 +1,17 @@
+
+
+Notes for NXP FLEXSPI soc-specific(soc) options:
+soc options: all options are separated by colons
+
+'base'                      : flexspi controller base address (default: 0x5D120000)
+'irq'                       : flexspi controller IRQ number (default: 124)
+'abma_base'                 : flexspi controller ABMA mapping base address (default: 0x08000000)
+'octcomb_en'=[0|1]          : enable Octal combination mode (default: enabled)
+'rxclksrc'                  : Sample Clock source selection for Flash Reading(default: 0). Note: check RXCLKSRC field of MCR0 register for details.
+
+
+Examples of soc options:
+For imx8qm-mek board:
+%C -s verbose=1,soc=base=0x5D120000:irq=124:abma_base=0x08000000
+For imx95-evk board:
+%C -s verbose=1,soc=base=0x425E0000:irq=80:abma_base=0x28000000

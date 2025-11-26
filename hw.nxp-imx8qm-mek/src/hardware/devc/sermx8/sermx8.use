@@ -1,0 +1,20 @@
+%C - Serial driver for i.MX UARTs
+
+%C [options] [port[,irq]] &
+%C specific options:
+ -d[,name]    Use DMA mode(default is non-DMA mode).  Optionally specify the dma library to use(default is edma).
+ -l number    Number of IDLE characters (default 4). Used only when DMA mode is enabled. Possible values: 1, 2, 4, 8, 16, 32, 64, 128.
+ -t number    Set receive FIFO trigger level (default 1)
+ -T number    Set number of characters to send to transmit FIFO (default 32)
+
+Examples:
+
+# Disable HW and SW flow control for an UART device with the base address 0x5A080000 and the IRQ 253
+# and enabled edited mode - useful for a debug port.
+%C -e -F -S 0x5A080000,253
+
+# Enable DMA and HW Flow Control for an UART device with the base address 0x5A080000 and the IRQ 253.
+%C -d -E -f -S 0x5A080000,253
+
+# Enable DMA using library libdma-edma5.so and HW Flow Control for an UART device with the base address 0x5A080000 and the IRQ 253.
+%C -d,edma5 -E -f -S 0x5A080000,253

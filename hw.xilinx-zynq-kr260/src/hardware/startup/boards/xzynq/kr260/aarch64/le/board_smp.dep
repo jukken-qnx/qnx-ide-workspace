@@ -1,0 +1,10 @@
+board_smp.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/boards/xzynq/board_smp.c \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\sys\startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\aarch64\cpu_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\arm\armboth_startup.h \
+ c:\users\jukken\ide-8.0-workspace\hw.xilinx-zynq-kr260\install\usr\include\sys\restore_ifs.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/boards/public/soc/xilinx/mpsoc.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/boards/public/soc/xilinx/xzynq.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.xilinx-zynq-kr260/src/hardware/startup/boards/public/soc/xilinx/xzynq_irq.h

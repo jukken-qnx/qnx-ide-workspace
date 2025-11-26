@@ -1,0 +1,8 @@
+STATE=Desktop
+INSTALLDIR=aarch64le/sbin/
+INSTALLNAME=i2c-xzynq
+NAME=i2c-xzynq
+USER=jukken
+HOST=CI0600000002228
+DATE=2025/11/24-17:33:38-WEST
+DESCRIPTION=Xilinx Xzynq/Versal I2C Driver

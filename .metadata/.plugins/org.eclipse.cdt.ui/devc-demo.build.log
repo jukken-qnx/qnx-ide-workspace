@@ -1,0 +1,7 @@
+16:19:30 **** Build of configuration aarch64le-debug for project devc-demo ****
+make -j12 all 
+qcc -g -Vgcc_ntoaarch64le -Wc,-Wall   -c -o main.o main.c
+qcc main.o -g -Vgcc_ntoaarch64le -lio-char -lsmmu -lsecpol -o devc-demo
+
+16:19:31 Build Finished. 0 errors, 0 warnings. (took 1s.6ms)
+

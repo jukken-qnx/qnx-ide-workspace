@@ -1,0 +1,7 @@
+imx8_hc.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devb/sdmmc/sdiodi/hc/imx8_hc.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devb/sdmmc/sdiodi/internal.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devb/sdmmc/sdiodi/include/sdiodi.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devb/sdmmc/sdiodi/include/mmc.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/hardware/devb/sdmmc/sdiodi/include/sd.h \
+ bs.h

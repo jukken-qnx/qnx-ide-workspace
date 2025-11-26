@@ -1,0 +1,5 @@
+bcm2711_dmac.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/lib/dma/bcm2711/bcm2711_dmac.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/lib/dma/public/hw/dma.h \
+ c:\users\jukken\ide-8.0-workspace\hw.raspberrypi-bcm2711-rpi4\install\usr\include\aarch64\bcm2711.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/lib/dma/bcm2711/bcm2711_dmac.h

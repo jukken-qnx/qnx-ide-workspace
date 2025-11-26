@@ -1,0 +1,6 @@
+17:54:54 **** Incremental Build of configuration aarch64le-debug for project rm_writing ****
+make -j12 all 
+make: Nothing to be done for 'all'.
+
+17:54:55 Build Finished. 0 errors, 0 warnings. (took 100ms)
+

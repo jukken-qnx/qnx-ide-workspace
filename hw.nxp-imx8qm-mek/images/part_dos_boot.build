@@ -1,0 +1,12 @@
+# The DOS partition only needs to be large enough to hold the IFS
+# Set the DOS partition (t12) to 200MB in this example
+[num_sectors=409600]
+
+# Create the boot image with the name required by your board's firmware
+qnx-ifs=../mek/qnx-ifs-cpu-mek
+
+# Save IFS copies
+IMX-DTB=../../install/usr/lib/fsl-imx8qm-mek.dtb
+qnx-ifs-cpu-mek=../mek/qnx-ifs-cpu-mek
+qnx-ifs-cpu-mek-smmu=../mek/qnx-ifs-cpu-mek-smmu
+[+optional] qnx-ifs-cpu-mek-hyp=../mek/qnx-ifs-cpu-mek-hyp

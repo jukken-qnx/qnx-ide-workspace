@@ -1,0 +1,8 @@
+%C - Serial driver for UltraScale+ MPSoC UARTs
+
+%C [options] [port[,irq]] &
+%C specific options:
+ -l number    Set flow control delay (4-64; default = 0)
+ -r (0|1)     Set the real clock value from syspage/command-line '-c' option to /dev/clock (default = 1)
+ -t number    Set receive FIFO trigger level (1-63; default 32)
+ -T number    Set number of characters to send to transmit FIFO (1-63; default 32)

@@ -1,0 +1,4 @@
+slogf.o: \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/lib/dma/bcm2711/slogf.c \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/lib/dma/bcm2711/bcm2711_dmac.h \
+ C:/Users/jukken/ide-8.0-workspace/hw.raspberrypi-bcm2711-rpi4/src/lib/dma/public/hw/dma.h

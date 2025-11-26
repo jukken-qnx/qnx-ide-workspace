@@ -1,0 +1,28 @@
+<!-- Unless otherwise specified, values/attributes are free-form strings -->
+    <!-- type is currently either BSP or SourceOnly -->
+<sourcePackage type="BSP" id="hw.xilinx-zynq-kr260">
+    <title>Xilinx Zynq UltraScale+ MPSoC KR260</title>
+    <release>0.3.0</release>
+    <maturity>Development Build</maturity>
+    <license>QDL and Apache II</license>
+    <startup>startup-xzynq-kr260</startup>
+    <requires>package: com.qnx.${baselineId}.target.fs.flash3 (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.drivers.flash (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.net.devs.cgem (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.net.iosock (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.net.devsfdt (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.net.modsphy (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.net.devsusb (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.microkernel.core (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.net.openSSH (>= 0.1.0)</requires>
+    <description> This package contains the source and build files for targeting QNX OS on the Xilinx Zynq UltraScale+ MPSoC KR260 Starter Kit.</description>
+    <vendor>BlackBerry Limited</vendor>
+    <qnxTargetVersion>SDP8.0</qnxTargetVersion>
+        <qnxTargetCPU variant="aarch64le">AARCH64</qnxTargetCPU>
+        <property key="f.swtype" value="I"/>
+	<!-- type is currently only import, will be extended in the future. -->
+    <bsp type="import">
+        <import id="bsp-xilinx-xzynq-kr260">images/kr260.build</import>
+    </bsp>
+</sourcePackage>
+

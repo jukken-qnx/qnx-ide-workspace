@@ -1,0 +1,6 @@
+15:44:00 **** Incremental Build of configuration aarch64le-debug for project msg_rec_send ****
+make -j12 all 
+make: Nothing to be done for 'all'.
+
+15:44:01 Build Finished. 0 errors, 0 warnings. (took 99ms)
+

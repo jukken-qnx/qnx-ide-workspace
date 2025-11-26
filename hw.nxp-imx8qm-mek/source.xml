@@ -1,0 +1,29 @@
+<!-- Unless otherwise specified, values/attributes are free-form strings -->
+    <!-- type is currently either BSP or SourceOnly -->
+<sourcePackage type="BSP" id="hw.nxp-imx8qm-mek">
+    <title>NXP i.MX 8 QuadMax MEK</title>
+    <release>0.1.0</release>
+    <license>QDL and Apache II</license>
+    <startup>startup-imx8x-qm-cpu-mek</startup>
+    <requires>package: com.qnx.${baselineId}.target.microkernel.core (>= 2.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.screen.device_input_screen</requires>
+    <requires>package: com.qnx.${baselineId}.target.screen.board.nxp.gpu.vivante</requires>
+    <requires>package: com.qnx.${baselineId}.target.screen.board.imx8qm</requires>
+    <requires>package: com.qnx.${baselineId}.target.screen.base</requires>
+    <requires>package: com.qnx.${baselineId}.target.screen.fonts.engine</requires>
+    <requires>package: com.qnx.${baselineId}.target.screen.img_codecs</requires>
+    <requires>package: com.qnx.${baselineId}.target.pci.hw.nxp_imx8_cpu</requires>
+    <requires>package: com.qnx.${baselineId}.target.os_services.smmu.cfg.imx8</requires>
+    <requires>package: com.qnx.${baselineId}.target.fs.flash3 (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.drivers.flash (>= 0.0.2)</requires>
+    <requires>package: com.qnx.${baselineId}.target.net.openSSH (>= 0.1.0)</requires>
+    <description>This board support package is for the i.MX 8 QuadMax Multisensory Enablement Kit (MEK). This BSP contains prebuilt binaries and buildfiles to boot your board with the QNX RTOS. In addition, this BSP provides source code for various drivers that you can build. For documentation to use this BSP, download the user's guide from the QNX website.</description>
+    <vendor>BlackBerry Limited</vendor>
+    <qnxTargetVersion>SDP8.0</qnxTargetVersion>
+    <qnxTargetCPU variant="aarch64le">AARCH64</qnxTargetCPU>
+    <property key="f.swtype" value="I"/>
+    <!-- type is currently only import, will be extended in the future. -->
+    <bsp type="import">
+        <import id="nxp-imx8qm-mek">images/mek/imx8qm-cpu-mek.build</import>
+    </bsp>
+</sourcePackage>

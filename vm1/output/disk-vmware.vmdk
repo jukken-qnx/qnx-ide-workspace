@@ -1,0 +1,14 @@
+# Disk DescriptorFile
+version=1
+encoding="UTF-8"
+CID=586d1a42
+parentCID=ffffffff
+createType="monolithicFlat"
+
+# Extent description
+RW 287441 FLAT "disk-vmware" 0
+
+# The Disk Data Base 
+#DDB
+
+ddb.longContentID = "184f6310b5bbe612f526cb82586d1a42"
